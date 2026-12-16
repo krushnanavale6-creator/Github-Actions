@@ -1,22 +1,18 @@
-# Workflow
 
+# Workflow
 name: hello
 
-# On tells when the workflow should run
+# When the workflow should run
 on:
   workflow_dispatch:
 
-# Job tells what the workflow should do
+# Jobs tell GitHub what to execute
 jobs:
   say-hello:
-    # Creates an ephermal Container with ubuntu running
+    # GitHub-hosted Ubuntu runner
     runs-on: ubuntu-latest
-    # That ephermal container will have to execute , hence name those steps and use run: run has the command
-    steps:
-        - name:Say hello to everyone
-        run: echo "Hello dosto"
-# Steps
-# Should be inside the job
 
-# Actions
-# Should be inside the steps
+    # Steps must be inside the job
+    steps:
+      - name: Say hello to everyone
+        run: echo "Hello dosto"
