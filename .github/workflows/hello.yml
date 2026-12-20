@@ -4,7 +4,7 @@ name: hello
 
 # When the workflow should run
 on:
-  workflow_dispatch:
+  workflow_dispatch: 
 
 # Jobs tell GitHub what to execute
 jobs:
